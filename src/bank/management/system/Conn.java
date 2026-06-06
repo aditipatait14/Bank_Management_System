@@ -9,7 +9,7 @@ public class Conn {
     {
         try{
             Class.forName("org.postgresql.Driver");
-            c = DriverManager.getConnection("jdbc:postgresql:bankmanagementsystem","postgres","abcd1234");
+            c = DriverManager.getConnection("jdbc:postgresql:bankmanagementsystem","postgres","password");
             s = c.createStatement();
         } catch(Exception e){
             System.out.println(e);
