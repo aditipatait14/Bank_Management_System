@@ -17,7 +17,7 @@ public class UpdateDemo {
        {
         Class.forName("org.postgresql.Driver");
         System.out.println("Driver loaded");
-        con = DriverManager.getConnection("jdbc:postgresql:empdb","postgres","abcd1234");
+        con = DriverManager.getConnection("jdbc:postgresql:empdb","postgres","password");
         st = con.createStatement();
         ps1 = con.prepareStatement("update employee set name=? where id=?");
  
