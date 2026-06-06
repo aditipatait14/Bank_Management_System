@@ -17,7 +17,7 @@ public class JDBCDemoOp {
        {
         Class.forName("org.postgresql.Driver");
         System.out.println("Driver loaded");
-        con = DriverManager.getConnection("jdbc:postgresql:empdb","postgres","abcd1234");
+        con = DriverManager.getConnection("jdbc:postgresql:empdb","postgres","password");
         st = con.createStatement();
         ps1 = con.prepareStatement("Insert into employee values(?,?,?)");
         ps2 = con.prepareStatement("Delete from employee where id = ?");
