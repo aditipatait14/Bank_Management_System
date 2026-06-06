@@ -14,7 +14,7 @@ public class JDbcDemo {
         {
             Class.forName("org.postgresql.Driver");
             System.out.println("Driver loaded");
-            con = DriverManager.getConnection("jdbc:postgresql:empdb","postgres","abcd1234");
+            con = DriverManager.getConnection("jdbc:postgresql:empdb","postgres","password");
             if(con==null)
             
                 System.out.println("Connection failed");
