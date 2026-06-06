@@ -10,7 +10,7 @@ public class DonarTable {
         
         Statement stmt;
         Class.forName("org.postgresql.Driver");
-        Connection con = DriverManager.getConnection("jdbc:postgresql:projectdb","postgres","abcd1234");
+        Connection con = DriverManager.getConnection("jdbc:postgresql:projectdb","postgres","password");
       stmt = con.createStatement();
         ResultSet rs = stmt.executeQuery("select*from project2");
         ResultSetMetaData rsmd = rs.getMetaData();
